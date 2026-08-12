@@ -55,3 +55,14 @@ img{
     border-radius: 16px;
     width: 100%;
 }
+
+footer{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-bottom: 48px;
+}
+
+footer img{
+    width: 25%;
+    margin-top: middle;
+}
